@@ -3,9 +3,12 @@ __Programación Funcional y Reactiva Trabajo de consulta Higher Order Functions_
 
 METODO DE INTEGRACION SIMPSOM 1/3
 
-Otra forma de obtener una estimación de la integral, mas cercana a la integral exacta, consiste
-en aproximar f(x) usando polinomios de interpolación de orden superior a uno. Es un método de segundo orden, es decir, es un método basado en
-integrar un polinomio de interpolación de segundo grado.
+Regla de Simpson
+
+Método de integración para calcular integrales definidas donde se conectan grupos sucesivos de puntos sobre la curva mediante parábolas.
+
+![image](https://github.com/alexsan11/ConsultaProgramacion/assets/115738993/630fd804-c91e-4d19-956d-15f4007ba43f)
+
 
 ![image](https://github.com/alexsan11/ConsultaProgramacion/assets/115738993/47a85d90-1f4b-4b99-ade6-7590d5fc30d2)
 
